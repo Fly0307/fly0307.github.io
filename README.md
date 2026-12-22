@@ -1,5 +1,7 @@
 # UnlearnedMan · Orbital Archive
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
+
 这是 UnlearnedMan 的个人主页与 Markdown 博客。站点使用 Astro 生成静态文件，并发布到 [https://fly0307.github.io/](https://fly0307.github.io/)。
 
 ## 本地开发
@@ -80,3 +82,7 @@ featured: true
 公开身份信息仅维护为 UnlearnedMan、上海交通大学硕士在读、`fly0307@sjtu.edu.cn`，以及已确认的 MobiAgent 和 Penglai 项目信息。请勿添加未经确认的姓名、院系、日期、职称、论文或贡献声明。
 
 旧作者内容、旧主页链接和旧 Gitalk 配置（包括 `Dunky-Z/comment`）均不得重新引入。本站不包含评论系统、OAuth、分析或跟踪脚本。
+
+## License
+
+Licensed under the [MIT + NO CLAUDE License (MITNC-1.0)](LICENSE).
